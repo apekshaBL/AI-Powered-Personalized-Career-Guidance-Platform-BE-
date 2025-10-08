@@ -21,7 +21,7 @@ public class EmailService {
 		message.setTo(email);
 		message.setFrom(fromEmail);
 		message.setSubject("Verify Your Email - Career Guidance Platform");
-		message.setText("Please click the link to verify your email: http://localhost:3000/verify-email?token=" + token);
+		message.setText("Please click the link to verify your email: http://localhost:5173/verify-email?token=" + token);
 		mailSender.send(message);
 	}
 
